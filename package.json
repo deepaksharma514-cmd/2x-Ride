@@ -1,0 +1,14 @@
+{
+  "name": "2xride",
+  "private": true,
+  "version": "1.0.0",
+  "workspaces": ["shared", "server", "apps/customer", "apps/partner"],
+  "scripts": {
+    "dev:server": "npm run dev -w server",
+    "dev:customer": "npm run dev -w apps/customer",
+    "dev:partner": "npm run dev -w apps/partner",
+    "build": "npm run build -w apps/customer && npm run build -w apps/partner",
+    "test": "npm test -w server",
+    "typecheck": "npm run typecheck -w apps/customer && npm run typecheck -w apps/partner && npm run typecheck -w server"
+  }
+}
